@@ -1,0 +1,121 @@
+###
+//==================REGISTRATION OF USER =====================================
+POST http://localhost:3000/user-api/register
+Content-Type: application/json
+
+{
+  "firstName": "Kandula",
+  "lastName": "Sravya",
+  "email": "sravya@gmail.com",
+  "password": "sravya123",
+  "profileImageUrl": "hjcsyzhdbcxjnvxcuys",
+  "role": "USER"
+}
+###
+//=================LOGIN OF USER =====================================
+POST http://localhost:3000/common-api/login
+Content-Type: application/json
+
+{
+  "email":"sravya@gmail.com",
+  "password":"sravya123"
+}
+
+###
+//=================REGISTRATION OF AUTHOR1 =====================================
+POST http://localhost:3000/author-api/users
+Content-Type: application/json
+
+{
+  "firstName": "Kandula",
+  "lastName": "Shravya",
+  "email": "shravya@gmail.com",
+  "password": "shravya123",
+  "profileImageUrl": "hjcsyzhdbcxjnvxcuyshsjdhshnbdjys"
+
+}
+//=================REGISTRATION OF AUTHOR2 =====================================
+###
+POST http://localhost:3000/author-api/users
+Content-Type: application/json
+
+{
+  "firstName": "gudladhona",
+  "lastName": "greeshma",
+  "email": "greeshma@gmail.com",
+  "password": "greeshma123",
+  "profileImageUrl": "hjcsyzhdbcxjnvxcuyshsjdhshnbdjysmmsuhchscuygdbjsu7d"
+
+}
+//=================REGISTRATION OF AUTHOR3 =====================================
+###
+POST http://localhost:3000/author-api/users
+Content-Type: application/json
+
+{
+  "firstName": "Ravi",
+  "lastName": "Kumar",
+  "email": "ravi@gmail.com",
+  "password": "ravi123",
+  "profileImageUrl": "hsggjdchdhjcbdbchdbchdbjdcbjdbjdvffvg"
+}
+//=================CREATING OF ARTICLE1 =====================================
+###
+POST http://localhost:3000/author-api/articles
+Content-Type: application/json
+
+{
+  "authorId":"698abe57f64ca40ef993493e",
+  "title":"Article1",
+  "category":"java",
+  "content":"sdghegscgdsjcgbjdhbcudhsbvcjhdhbvmjdb"
+}
+//=================CREATING OF ARTICLE2 =====================================
+###
+POST http://localhost:3000/author-api/articles
+Content-Type: application/json
+
+{
+  "authorId": "698ac6eef81e27c1fe48f0b4",
+  "title": "Article2",
+  "category": "javascript",
+  "content": "sdghegscgdsjcgbjdhbcudhsbvcjhdhbvmjdrrrrrrrrrrrrr"
+}
+###
+//=================READING ARTICLES OF AN AUTHOR WITH ITS ID =====================================
+
+GET http://localhost:3000/author-api/articles/698ac6eef81e27c1fe48f0b4
+//=================MODIFYING THE ARTICLES=====================
+###
+PUT http://localhost:3000/author-api/articles/698ac92135c939e54784f4af/698abe57f64ca40ef993493e
+Content-Type: application/json
+
+{
+  "title":"python",
+  "category":"article99"
+}
+//=================DELETING THE ARTICLES=====================
+###
+DELETE http://localhost:3000/author-api/articles/698ac92135c939e54784f4af/698abe57f64ca40ef993493e
+//test res
+###
+GET http://localhost:3000/test
+
+//========================admin blocking===================================== 
+###
+PUT http://localhost:3000/admin-api/block/698abe57f64ca40ef993493e
+
+//=======================admin unblocking the users============================
+###
+PUT http://localhost:3000/admin-api/unblock/698abe57f64ca40ef993493e
+//=================
+###
+PUT http://localhost:3000/common-api/change-password/698abe57f64ca40ef993493e
+Content-Type: application/json
+
+{
+  "currentPassword": "shravya123",
+  "newPassword":"kandulasravya123"
+}
+###
+
